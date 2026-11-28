@@ -1,0 +1,324 @@
+{
+  "schema": "photon.card.v1",
+  "site": {
+    "org": "geometor",
+    "org_name": "GEOMETOR",
+    "repo": "huntley",
+    "repo_name": "huntley",
+    "title": "H. E. Huntley",
+    "base_url": "https://geometor.github.io/huntley",
+    "github_url": "https://github.com/geometor/huntley",
+    "emblem": "https://geometor.github.io/huntley/_static/medallion.svg"
+  },
+  "cards": {
+    "about/index": {
+      "id": "about/index",
+      "docname": "about/index",
+      "type": "article",
+      "title": "About",
+      "url": "https://geometor.github.io/huntley/about/",
+      "description": "geometor.huntley is developed and maintained by phiarchitect as part of the GEOMETOR organization.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "About"
+    },
+    "bibliography": {
+      "id": "bibliography",
+      "docname": "bibliography",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/huntley/bibliography.html",
+      "description": "H. E. Huntley, The Divine Proportion: A Study in Mathematical Beauty.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "cite-primary-work"
+      ]
+    },
+    "catalog/index": {
+      "id": "catalog/index",
+      "docname": "catalog/index",
+      "type": "book",
+      "title": "Mathematical Catalog",
+      "url": "https://geometor.github.io/huntley/catalog/",
+      "description": "An exact symbolic mathematical catalog and cross-corpus concordance inspired by H. E. Huntley’s classic 1970 treatise The Divine Proportion: A Study in Mathematical Beauty.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Mathematical Catalog",
+      "facets": {
+        "author": "H. E. Huntley (1970) · Exact Synthesis by GEOMETOR",
+        "year": "1970",
+        "year_sort": 1970,
+        "year_display": "1970",
+        "edition_year": "2026"
+      },
+      "labels": [
+        "huntley-catalog"
+      ]
+    },
+    "changelog": {
+      "id": "changelog",
+      "docname": "changelog",
+      "type": "article",
+      "title": "changelog",
+      "url": "https://geometor.github.io/huntley/changelog.html",
+      "description": "Initialize geometor.huntley (catalog archetype): Exact symbolic mathematical catalog and concordance inspired by The Divine Proportion: A Study in Mathematical Beauty (H. E. Huntley).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "changelog"
+    },
+    "connect": {
+      "id": "connect",
+      "docname": "connect",
+      "type": "section",
+      "title": "Connect",
+      "url": "https://geometor.github.io/huntley/connect.html",
+      "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Connect",
+      "labels": [
+        "connect"
+      ]
+    },
+    "demos/demo": {
+      "id": "demos/demo",
+      "docname": "demos/demo",
+      "type": "article",
+      "title": "Demo",
+      "url": "https://geometor.github.io/huntley/demos/demo.html",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Demo"
+    },
+    "demos/index": {
+      "id": "demos/index",
+      "docname": "demos/index",
+      "type": "article",
+      "title": "Demos",
+      "url": "https://geometor.github.io/huntley/demos/",
+      "description": "Executable demonstration scripts in demos/:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Demos"
+    },
+    "glossary": {
+      "id": "glossary",
+      "docname": "glossary",
+      "type": "article",
+      "title": "Glossary",
+      "url": "https://geometor.github.io/huntley/glossary.html",
+      "description": "Open-source scholarly and symbolic engineering workspace containing geometor.huntley.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Glossary"
+    },
+    "index": {
+      "id": "index",
+      "docname": "index",
+      "type": "project",
+      "title": "H. E. Huntley",
+      "url": "https://geometor.github.io/huntley/",
+      "description": "H. E. Huntley (1892–1975) captured the quiet elegance of mathematical beauty in The Divine Proportion (1970), weaving together the golden section \\phi, Fibonacci numbers, Kepler’s right triangle, and equiangular spirals into a classic…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "H. E. Huntley Medallion"
+    },
+    "log/26.319-000000/index": {
+      "id": "log/26.319-000000/index",
+      "docname": "log/26.319-000000/index",
+      "type": "log",
+      "title": "Initialize huntley (catalog)",
+      "url": "https://geometor.github.io/huntley/log/26.319-000000/",
+      "description": "Initialized geometor.huntley (catalog archetype) via clerk init: Exact symbolic mathematical catalog and concordance inspired by The Divine Proportion: A Study in Mathematical Beauty (H. E. Huntley).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Initialize huntley (catalog)",
+      "facets": {
+        "author": "phiarchitect",
+        "date": "26.319-000000",
+        "tags": [
+          "init",
+          "catalog"
+        ],
+        "categories": [
+          "initialization"
+        ]
+      }
+    },
+    "log/index": {
+      "id": "log/index",
+      "docname": "log/index",
+      "type": "article",
+      "title": "Log",
+      "url": "https://geometor.github.io/huntley/log/",
+      "description": "Chronological development and research log for geometor.huntley.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Log"
+    },
+    "modules/api/src/geometor/huntley/__main__/index": {
+      "id": "modules/api/src/geometor/huntley/__main__/index",
+      "docname": "modules/api/src/geometor/huntley/__main__/index",
+      "type": "article",
+      "title": "src.geometor.huntley.__main__",
+      "url": "https://geometor.github.io/huntley/modules/api/src/geometor/huntley/__main__/",
+      "description": "Package entry point for python -m geometor.huntley.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "src.geometor.huntley.__main__"
+    },
+    "modules/api/src/geometor/huntley/app/index": {
+      "id": "modules/api/src/geometor/huntley/app/index",
+      "docname": "modules/api/src/geometor/huntley/app/index",
+      "type": "article",
+      "title": "src.geometor.huntley.app",
+      "url": "https://geometor.github.io/huntley/modules/api/src/geometor/huntley/app/",
+      "description": "Command-line interface for geometor.huntley.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "src.geometor.huntley.app"
+    },
+    "modules/api/src/geometor/huntley/catalog/index": {
+      "id": "modules/api/src/geometor/huntley/catalog/index",
+      "docname": "modules/api/src/geometor/huntley/catalog/index",
+      "type": "article",
+      "title": "src.geometor.huntley.catalog",
+      "url": "https://geometor.github.io/huntley/modules/api/src/geometor/huntley/catalog/",
+      "description": "Catalog manifest loader and exact-symbolic validation helpers.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "src.geometor.huntley.catalog"
+    },
+    "modules/api/src/geometor/huntley/index": {
+      "id": "modules/api/src/geometor/huntley/index",
+      "docname": "modules/api/src/geometor/huntley/index",
+      "type": "article",
+      "title": "src.geometor.huntley",
+      "url": "https://geometor.github.io/huntley/modules/api/src/geometor/huntley/",
+      "description": "Public package interface for geometor.huntley.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "src.geometor.huntley"
+    },
+    "modules/index": {
+      "id": "modules/index",
+      "docname": "modules/index",
+      "type": "article",
+      "title": "Modules",
+      "url": "https://geometor.github.io/huntley/modules/",
+      "description": "API summary for geometor.huntley:",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Modules"
+    },
+    "people/huntley": {
+      "id": "people/huntley",
+      "docname": "people/huntley",
+      "type": "person",
+      "title": "H. E. Huntley",
+      "url": "https://geometor.github.io/huntley/people/huntley.html",
+      "description": "Primary author associated with The Divine Proportion: A Study in Mathematical Beauty.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "H. E. Huntley",
+      "facets": {
+        "death_year": "1986",
+        "death_year_sort": 1986,
+        "lifespan": "1892–1986"
+      },
+      "labels": [
+        "person-huntley"
+      ]
+    },
+    "people/index": {
+      "id": "people/index",
+      "docname": "people/index",
+      "type": "article",
+      "title": "People",
+      "url": "https://geometor.github.io/huntley/people/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "People",
+      "labels": [
+        "persons"
+      ]
+    },
+    "sources/huntley-1970-dover": {
+      "id": "sources/huntley-1970-dover",
+      "docname": "sources/huntley-1970-dover",
+      "type": "source_record",
+      "title": "The Divine Proportion: A Study in Mathematical Beauty (1970)",
+      "url": "https://geometor.github.io/huntley/sources/huntley-1970-dover.html",
+      "description": "Independent symbolic catalog indexing golden triangles, Lemoine scores, and Fibonacci identities.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "The Divine Proportion: A Study in Mathematical Beauty (1970)",
+      "facets": {
+        "author": "H. E. Huntley",
+        "year": "1970",
+        "year_sort": 1970,
+        "year_display": "1970",
+        "era": "17 U.S.C. § 102(b) Catalog",
+        "site_url": "https://archive.org/details/divineproportion0000hunt_o2w9",
+        "languages": [
+          "English"
+        ]
+      },
+      "labels": [
+        "source-huntley-1970-dover"
+      ]
+    },
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/huntley/sources/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "todos/index": {
+      "id": "todos/index",
+      "docname": "todos/index",
+      "type": "article",
+      "title": "Todos",
+      "url": "https://geometor.github.io/huntley/todos/",
+      "description_source": "empty",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Todos"
+    },
+    "usage/index": {
+      "id": "usage/index",
+      "docname": "usage/index",
+      "type": "section",
+      "title": "Usage",
+      "url": "https://geometor.github.io/huntley/usage/",
+      "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "Usage",
+      "labels": [
+        "usage"
+      ]
+    }
+  },
+  "labels": {
+    "bibliography": "bibliography",
+    "cite-primary-work": "bibliography",
+    "huntley-catalog": "catalog/index",
+    "connect": "connect",
+    "person-huntley": "people/huntley",
+    "persons": "people/index",
+    "source-huntley-1970-dover": "sources/huntley-1970-dover",
+    "sources": "sources/index",
+    "usage": "usage/index"
+  }
+}
