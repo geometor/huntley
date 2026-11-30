@@ -15,19 +15,9 @@ H. E. Huntley
 Inside This Reference
 ---------------------
 
-.. container:: home-book-hero no-thumb
-
-   .. container:: home-book-body
-
-      .. rubric:: Dover Monograph · 1970 · 13 Chapters · Exact SymPy Concordance
-
-      **The Divine Proportion — Mathematical Catalog & Concordance** — A complete thirteen-chapter atomic catalog (``HUNT-02.01`` through ``HUNT-13.01``) indexing Huntley's golden ellipse, pill-maker tangency locus, two-plate glass reflections, Pascal's Fibonacci diagonals, and *spira mirabilis*, cross-referenced across Euclid, Knott, and Posamentier.
-
-      .. container:: home-actions
-
-         * :doc:`Open Mathematical Catalog → <catalog/index>`
-         * :doc:`Explore Demos → <demos/index>`
-         * :doc:`Python Modules → <modules/index>`
+.. card:: catalog/index
+   :layout: hero
+   :highlights: Demos <demos/index>, Python Modules <modules/index>
 
 Key Features
 ------------
