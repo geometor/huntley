@@ -9,6 +9,8 @@
 :year: 1970
 :edition_year: 2026
 :excerpt: An exact symbolic mathematical catalog and cross-corpus concordance inspired by H. E. Huntley's classic 1970 treatise The Divine Proportion: A Study in Mathematical Beauty.
+:kicker: Dover Monograph · 1970 · 13 Chapters · Exact SymPy Concordance
+:description: A complete thirteen-chapter atomic catalog (HUNT-02.01 through HUNT-13.01) indexing Huntley's golden ellipse, pill-maker tangency locus, two-plate glass reflections, Pascal's Fibonacci…
 
 .. _huntley-catalog:
 
