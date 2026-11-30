@@ -52,7 +52,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <people/index>` — Biographical profiles of H. E. Huntley and cited mathematicians
-      * :doc:`Bibliography <bibliography>` — Primary 1970 Dover edition and historical literature
+      * :doc:`Bibliography </bibliography/index>` — Primary 1970 Dover edition and historical literature
       * :doc:`Glossary <glossary>` — Key definitions of golden gnomons, Lucas sequences, and logarithmic spirals
 
    .. container:: home-col
@@ -70,7 +70,7 @@ Reference & Project
    catalog/index
    about/index
    people/index
-   bibliography
+   bibliography/index
    usage/index
    demos/index
    todos/index

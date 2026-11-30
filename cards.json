@@ -23,19 +23,39 @@
       "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
       "image_alt": "About"
     },
-    "bibliography": {
-      "id": "bibliography",
-      "docname": "bibliography",
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
       "type": "article",
       "title": "Bibliography",
-      "url": "https://geometor.github.io/huntley/bibliography.html",
+      "url": "https://geometor.github.io/huntley/bibliography/",
       "kicker": "GEOMETOR • huntley",
-      "description": "H. E. Huntley, The Divine Proportion: A Study in Mathematical Beauty.",
-      "description_source": "fallback",
+      "description": "Works cited and referenced inside the original treatises (through 1975).",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
-        "bibliography",
+        "bibliography"
+      ]
+    },
+    "bibliography/primary-work": {
+      "id": "bibliography/primary-work",
+      "docname": "bibliography/primary-work",
+      "type": "reference",
+      "title": "The Divine Proportion: A Study in Mathematical Beauty",
+      "url": "https://geometor.github.io/huntley/bibliography/primary-work.html",
+      "kicker": "GEOMETOR • huntley",
+      "description": "H. E. Huntley, The Divine Proportion: A Study in Mathematical Beauty.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
+      "image_alt": "The Divine Proportion: A Study in Mathematical Beauty",
+      "facets": {
+        "author": "H. E. Huntley"
+      },
+      "bib": {
+        "citation_key": "primary_work"
+      },
+      "labels": [
         "cite-primary-work"
       ]
     },
@@ -334,8 +354,8 @@
     }
   },
   "labels": {
-    "bibliography": "bibliography",
-    "cite-primary-work": "bibliography",
+    "bibliography": "bibliography/index",
+    "cite-primary-work": "bibliography/primary-work",
     "huntley-catalog": "catalog/index",
     "connect": "connect",
     "person-huntley": "people/huntley",
