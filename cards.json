@@ -322,7 +322,8 @@
       "title": "Sources",
       "url": "https://geometor.github.io/huntley/sources/",
       "kicker": "GEOMETOR • huntley",
-      "description_source": "empty",
+      "description": "This codex organizes The Divine Proportion — Mathematical Catalog & Concordance into exact, verifiable geometric constructions and structured scholarly entries.",
+      "description_source": "fallback",
       "emblem": "https://geometor.github.io/huntley/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
